@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">NxtCore by NxtBits Innovations</title>
+  <defs>
+    <linearGradient id="nxt-gradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e5fd4"/>
+      <stop offset="0.58" stop-color="#1e5fd4"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="#0a2540" stroke="url(#nxt-gradient)" stroke-width="3"/>
+  <path d="M17 44V20h7l16 22h7V20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="17" cy="44" r="3" fill="#1e5fd4"/>
+  <circle cx="47" cy="20" r="3" fill="#f97316"/>
+</svg>

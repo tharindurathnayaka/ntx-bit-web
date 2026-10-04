@@ -1,0 +1,27 @@
+var nxt__trace__command_8c =
+[
+    [ "nxt_trace_command_entry_t", "structnxt__trace__command__entry__t.html", "structnxt__trace__command__entry__t" ],
+    [ "NXT_TEST_MESSAGE_DATA_SIZE", "nxt__trace__command_8c.html#ab83fdec55d436e30f65ccd650bd8893c", null ],
+    [ "nxt_trace_command_clear_response", "nxt__trace__command_8c.html#aff40f6b75700ece11b99f6f43f82d316", null ],
+    [ "nxt_trace_command_complete", "nxt__trace__command_8c.html#a385a9e01495371834ea04f956bc29c7d", null ],
+    [ "nxt_trace_command_find_handler", "nxt__trace__command_8c.html#ab78d43f1f3626ca41add3ca1bb6143eb", null ],
+    [ "nxt_trace_command_get_response", "nxt__trace__command_8c.html#a0208c88429a669b459473b389bf961ce", null ],
+    [ "nxt_trace_command_get_sequence", "nxt__trace__command_8c.html#ad4bda4e3219c78e9f7916d1e490ad759", null ],
+    [ "nxt_trace_command_handle_clear_buffer", "nxt__trace__command_8c.html#a1fb28736cce13950ad96da7c69d7daa9", null ],
+    [ "nxt_trace_command_handle_get_mutex_list", "nxt__trace__command_8c.html#ad89b9db7ddf76c8b4cfe2522e51c7913", null ],
+    [ "nxt_trace_command_handle_get_queue_list", "nxt__trace__command_8c.html#a2730743ec1cb7ff5c9f03df13362b6c3", null ],
+    [ "nxt_trace_command_handle_get_task_list", "nxt__trace__command_8c.html#acdd9044f68f6ed4f72e04df84793f0ef", null ],
+    [ "nxt_trace_command_handle_get_timer_list", "nxt__trace__command_8c.html#a8465ddb1d7952ad625e949b1c628d631", null ],
+    [ "nxt_trace_command_handle_set_event_mask", "nxt__trace__command_8c.html#a09670fce25f39e98df22fe95857eac0c", null ],
+    [ "nxt_trace_command_handle_start", "nxt__trace__command_8c.html#ad85870bfd39bc2d415f814e61c6d2008", null ],
+    [ "nxt_trace_command_handle_stop", "nxt__trace__command_8c.html#a3258049272a58d7a75c27628e30f6cea", null ],
+    [ "nxt_trace_command_init", "nxt__trace__command_8c.html#aefe889245b846d21efa00e341a8f1c44", null ],
+    [ "nxt_trace_command_is_new", "nxt__trace__command_8c.html#a1971342cb1595726299d73769d1717c2", null ],
+    [ "nxt_trace_command_process", "nxt__trace__command_8c.html#ada5ac87dfedfcc7d4205454fb3487e8a", null ],
+    [ "nxt_trace_command_send_object_list", "nxt__trace__command_8c.html#aaeb26df46b317fae03beaea6a57a0c63", null ],
+    [ "nxt_trace_write_message", "nxt__trace__command_8c.html#a8e5fd83638e6f375d1592f4f310331b8", null ],
+    [ "g_msg_data", "nxt__trace__command_8c.html#a43cdf247ebecfecbbb38b68351fdf0a2", null ],
+    [ "nxt_trace_command_table", "nxt__trace__command_8c.html#a4b4c50912e99434e7eecd505c85fdbae", null ],
+    [ "nxt_trace_last_sequence", "nxt__trace__command_8c.html#a50d6c2a9dd754ef9081a6506f4bd5663", null ],
+    [ "nxt_trace_response", "nxt__trace__command_8c.html#a7ce62126a7f5184a374a2239aedaf412", null ]
+];

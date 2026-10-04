@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['c_0',['c',['../structnxt__syscall__req__t_1_1_0fstruct_0e_8____unnamed0_____8args.html#a766198a7e3faa0e348605f92fdff6bd7',1,'nxt_syscall_req_t::[struct].__unnamed0__.args']]],
+  ['callback_1',['callback',['../structnxt__timeout.html#af82eb20e0d7ed2cc5cea9da38909a650',1,'nxt_timeout::callback'],['../structnxt__timer.html#a90bb3154dc7778277aaaaeeb32899343',1,'nxt_timer::callback'],['../structnxt__timer__create__params__t.html#a88bab6f183d27a2280e31670adcb5e95',1,'nxt_timer_create_params_t::callback']]],
+  ['capabilities_2',['capabilities',['../structnxt__channel__ops__t.html#ab21ba3d509678fb9c1d53ee48759ce69',1,'nxt_channel_ops_t']]],
+  ['capacity_3',['capacity',['../structnxt__stream__buffer__t.html#a6370580289cb855feddc5e73b54a939b',1,'nxt_stream_buffer_t']]],
+  ['cfsr_4',['cfsr',['../structnxt__fault__regs__t.html#a956acaf15f3081df69219f52709c464c',1,'nxt_fault_regs_t']]],
+  ['channel_5',['channel',['../structnxt__channel__table__entry__t.html#af544b0a84a30001f9bd9e75a6e5edad9',1,'nxt_channel_table_entry_t']]],
+  ['command_6',['command',['../structnxt__channel__rtt__control__t.html#ad5596551825b885af61ff610fd04c4bc',1,'nxt_channel_rtt_control_t::command'],['../structnxt__test__response__t.html#a55ae11882c1bdd95417a1ac6d225b4a0',1,'nxt_test_response_t::command']]],
+  ['command_5ftable_7',['command_table',['../nxt__test__command_8c.html#a9ddb0ece5e82f7a189417cd850995446',1,'nxt_test_command.c']]],
+  ['config_8',['config',['../structnxt__mempool__t.html#a7ce07054911944c09fb1b5f8a0686d36',1,'nxt_mempool_t']]],
+  ['context_9',['context',['../structnxt__channel__t.html#a25b6e67be5691287f181588364d29a1c',1,'nxt_channel_t']]],
+  ['context_5fswitch_5fcount_10',['context_switch_count',['../structnxt__task__cpu__stats__t.html#a0dcfafb4b8a6ce54e6c1f544580e412a',1,'nxt_task_cpu_stats_t']]],
+  ['context_5fswitches_11',['context_switches',['../structnxt__system__cpu__stats__t.html#a8a8730490ae7583349a18dd718ca3fa5',1,'nxt_system_cpu_stats_t']]],
+  ['control_12',['control',['../structnxt__cpu__context__t.html#a90cce5daf776089d87559d3dd67392cd',1,'nxt_cpu_context_t']]],
+  ['count_13',['count',['../structnxt__semaphore__t.html#a1097b84bca3be686607c48116da08cbc',1,'nxt_semaphore_t::count'],['../structnxt__stream__buffer__t.html#aac7e11c31a9b2a8ccadee506ef9d2b1e',1,'nxt_stream_buffer_t::count'],['../structnxt__test__response__t_1_1_0fstruct_0e_8data_8list.html#a7a7cccf08f95f2d47ed2f25697cd3b7c',1,'nxt_test_response_t::[union].data::[struct].data.list::count']]],
+  ['cpu_14',['cpu',['../structnxt__panic__info__t.html#a5946604ab1882ab067783c6ff5bc3aa6',1,'nxt_panic_info_t']]],
+  ['cpu_5fload_15',['cpu_load',['../structnxt__channel__rtt__status__t.html#a68e7aa0e0c65179067dbf44ced5141c4',1,'nxt_channel_rtt_status_t']]],
+  ['cpu_5fstats_16',['cpu_stats',['../structnxt__tcb.html#a2da0fd83f8fda9763826180ed5c71c4f',1,'nxt_tcb']]],
+  ['cpu_5fusage_5fpermille_17',['cpu_usage_permille',['../structnxt__system__cpu__stats__t.html#a6ff61408ce60dbe82841b163d4410eb0',1,'nxt_system_cpu_stats_t']]],
+  ['critical_5fnesting_18',['critical_nesting',['../nxt__kernel_8c.html#a01b262427a87a8155b4afdec7ea1c48e',1,'nxt_kernel.c']]],
+  ['current_5ftcb_19',['current_tcb',['../structnxt__scheduler__control__t.html#a53d6336a7947075b51ee52bf08f7b7ec',1,'nxt_scheduler_control_t']]],
+  ['current_5ftick_20',['current_tick',['../structnxt__timeout__manager__t.html#a3d54594a4ee31bc8f1e899b19a4a0dd1',1,'nxt_timeout_manager_t']]]
+];

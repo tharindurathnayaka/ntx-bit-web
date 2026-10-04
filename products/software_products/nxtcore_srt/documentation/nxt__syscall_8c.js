@@ -1,0 +1,27 @@
+var nxt__syscall_8c =
+[
+    [ "NXT_SYSCALL_REQ_INIT", "nxt__syscall_8c.html#aa2bbe080fb64e08df4e282b34542cd21", null ],
+    [ "nxt_syscall_delay", "nxt__syscall_8c.html#a96fae867a1a2c61d65ce9ae9f34f06c5", null ],
+    [ "nxt_syscall_event_flags_clear", "nxt__syscall_8c.html#a18b208416bbce2e462285f903ab9fc25", null ],
+    [ "nxt_syscall_event_flags_create", "nxt__syscall_8c.html#ab017772bfea22a27e7239868126f99d6", null ],
+    [ "nxt_syscall_event_flags_get", "nxt__syscall_8c.html#a0235ad215e5ddc3d6b3ab22109ed5a29", null ],
+    [ "nxt_syscall_event_flags_set", "nxt__syscall_8c.html#a1bc6b572f9161ba4cd72b19dd21b3273", null ],
+    [ "nxt_syscall_event_flags_wait", "nxt__syscall_8c.html#a88a25c871118c32149cfca2ca39b5993", null ],
+    [ "nxt_syscall_invoke", "nxt__syscall_8c.html#a717e05737a782546455044f87f5ab94b", null ],
+    [ "nxt_syscall_mutex_create", "nxt__syscall_8c.html#a616c1c1e1d6cf93ae254e8d9bbbb4ec6", null ],
+    [ "nxt_syscall_mutex_lock", "nxt__syscall_8c.html#aadbf2fb05047c3b74a7d9fda039b3f42", null ],
+    [ "nxt_syscall_mutex_unlock", "nxt__syscall_8c.html#a4510eef9ab1f37727807bf92e4e6e8b2", null ],
+    [ "nxt_syscall_start_bootstrap", "nxt__syscall_8c.html#a6d1c89a5cf0561d20b09800f59b5ddc0", null ],
+    [ "nxt_syscall_task_create", "nxt__syscall_8c.html#a1d5155bdddf2349fbc5d8c0efcf15d91", null ],
+    [ "nxt_syscall_task_resume", "nxt__syscall_8c.html#a18c9c1cb56143bb3055ee74f738557b3", null ],
+    [ "nxt_syscall_task_suspend", "nxt__syscall_8c.html#ae247f0adad9389d611ef58eb5eba8818", null ],
+    [ "nxt_syscall_timer_change_period", "nxt__syscall_8c.html#af489528fac9c3bfa1a5a7583e38c1731", null ],
+    [ "nxt_syscall_timer_create", "nxt__syscall_8c.html#a803eb8aaa48279783384fb7f1896c2b9", null ],
+    [ "nxt_syscall_timer_delete", "nxt__syscall_8c.html#adb73d24754d6f1cdbc98891ef468a530", null ],
+    [ "nxt_syscall_timer_get_remaining", "nxt__syscall_8c.html#ac24b1a7bb591bea9a0ab1b6d7091d1f2", null ],
+    [ "nxt_syscall_timer_get_state", "nxt__syscall_8c.html#a5206efaddeb15fdaa03e330045bf1ca4", null ],
+    [ "nxt_syscall_timer_restart", "nxt__syscall_8c.html#ae97e5349f751d40c324f72eea5053bed", null ],
+    [ "nxt_syscall_timer_start", "nxt__syscall_8c.html#adc562992b33e8d37fa0e525a0663be19", null ],
+    [ "nxt_syscall_timer_stop", "nxt__syscall_8c.html#a8b0877aec53670d5618dc9a1bdeb89c7", null ],
+    [ "nxt_syscall_yield", "nxt__syscall_8c.html#aaf9ee4b69f4f99ae3195cd705144a24c", null ]
+];

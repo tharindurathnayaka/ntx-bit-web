@@ -1,244 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NxtBits Innovations builds embedded systems, IoT products, electronics and software solutions in Sri Lanka.">
+  <title>NxtBits Innovations | Embedded, IoT & Product Engineering</title>
   <link rel="icon" type="image/png" href="images/icon.png">
-  <title>Nxtbit Innovations – Embedded Systems & Electronics</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
-
-  <!-- ── NAVBAR ── -->
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-n">Nxt</span><span class="logo-b">Bits</span>
-        <span class="logo-tag">Innovations</span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="index.html" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="contact.html">Contact Us</a>
+      <a class="logo" href="index.html" aria-label="NxtBits Innovations home"><span>Nxt</span><span class="logo-mark">Bits</span><span class="logo-tag">Innovations</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#services">Services</a>
+        <div class="nav-dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="dropdown-menu">
+            <a href="hardware-products.html"><i class="fa-solid fa-microchip" aria-hidden="true"></i>Hardware Products</a>
+            <a href="software-products.html"><i class="fa-solid fa-code" aria-hidden="true"></i>Software Products</a>
+          </div>
+        </div>
+        <a class="nav-link" href="contact.html">Contact Us</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="hamburger" type="button" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <!-- ── HERO ── -->
-  <section class="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="container hero-content">
-      <div class="hero-badge"><i class="fa fa-microchip"></i> Embedded · IoT · Electronics</div>
-      <h1>Engineering the <span class="highlight">Future</span><br/>One Bit at a Time</h1>
-      <p class="hero-sub">
-        Nxtbits Innovations designs and delivers cutting-edge embedded systems,
-        PCB solutions, and IoT products that power the next generation of smart devices.
-      </p>
-      <div class="hero-cta">
-        <a href="#services" class="btn btn-primary">Explore Services</a>
-        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">Embedded · IoT · Electronics · Software</span>
+        <h1>Engineering the <span class="accent">future</span>, one bit at a time.</h1>
+        <p class="hero-copy">We turn ambitious ideas into dependable connected products—from electronics and embedded firmware to the software that operates them.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">Explore our services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="contact.html">Start a conversation</a>
+        </div>
       </div>
-    </div>
-    <div class="hero-visual">
-      <div class="circuit-ring ring1"></div>
-      <div class="circuit-ring ring2"></div>
-      <div class="circuit-ring ring3"></div>
-      <i class="fa fa-microchip chip-icon"></i>
-    </div>
-  </section>
+      <div class="hero-orbit" aria-hidden="true"><i class="fa-solid fa-microchip hero-chip"></i></div>
+    </section>
 
-  <!-- ── STATS STRIP ── -->
-  <section class="stats-strip">
-    <div class="container stats-grid">
-      <div class="stat-item">
-        <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
-        <p>Projects Delivered</p>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
-        <p>Happy Clients</p>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
-        <p>Industry Domains</p>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
-        <p>Commitment</p>
+    <div class="stats-strip">
+      <div class="container stats-grid" aria-label="Company highlights">
+        <div class="stat"><strong>10+</strong><span>Projects delivered</span></div>
+        <div class="stat"><strong>5+</strong><span>Client partnerships</span></div>
+        <div class="stat"><strong>5+</strong><span>Industry domains</span></div>
+        <div class="stat"><strong>100%</strong><span>Engineering commitment</span></div>
       </div>
     </div>
-  </section>
 
-  <!-- ── ABOUT ── -->
-  <section class="about section" id="about">
-    <div class="container about-grid">
-      <div class="about-visual">
-        <div class="about-card card-glow">
-          <i class="fa fa-cpu"></i>
-          <h4>Embedded Systems</h4>
-          <p>ARM, RISC-V, AVR, PIC & more</p>
+    <section class="section section-muted" id="about">
+      <div class="container about-grid">
+        <div class="capability-stack" aria-label="Core capabilities">
+          <article class="capability-card" data-reveal><i class="fa-solid fa-microchip" aria-hidden="true"></i><div><h3>Embedded Systems</h3><p>ARM, RISC-V, AVR, PIC and real-time firmware</p></div></article>
+          <article class="capability-card" data-reveal><i class="fa-solid fa-wifi" aria-hidden="true"></i><div><h3>Connected Products</h3><p>MQTT, LoRa, BLE, Wi-Fi and cellular connectivity</p></div></article>
+          <article class="capability-card" data-reveal><i class="fa-solid fa-layer-group" aria-hidden="true"></i><div><h3>Product Platforms</h3><p>From schematic and PCB to dashboards and cloud</p></div></article>
         </div>
-        <div class="about-card card-glow">
-          <i class="fa fa-wifi"></i>
-          <h4>IoT Solutions</h4>
-          <p>MQTT, LoRa, BLE, Wi-Fi, Zigbee</p>
-        </div>
-        <div class="about-card card-glow">
-          <i class="fa fa-circuit-board"></i>
-          <h4>PCB Design</h4>
-          <p>Schematic to production-ready boards</p>
+        <div class="about-copy" data-reveal>
+          <span class="eyebrow">Who we are</span>
+          <h2>Practical engineering for <span class="accent">smarter products</span></h2>
+          <p>NxtBits Innovations is a Sri Lankan technology company helping businesses bridge the gap between an idea and a reliable electronic product. We combine hardware depth with modern software engineering to build solutions that are useful, scalable and ready for the real world.</p>
+          <p>From rapid prototypes to complete product platforms, we work as an extension of your team and keep the engineering clear at every stage.</p>
+          <a class="btn btn-primary" href="contact.html">Work with us</a>
         </div>
       </div>
-      <div class="about-text">
-        <div class="section-label">Who We Are</div>
-        <h2>Passionate Engineers <span class="highlight">Building Smart</span> Hardware</h2>
-        <p>
-          Nxtbits Innovations is a young, energy-driven startup focused on bridging the gap
-          between creative ideas and real-world electronic products. Our team combines deep
-          hardware expertise with modern software capabilities to craft reliable, scalable
-          embedded solutions.
-        </p>
-        <p>
-          From rapid prototyping to full-scale product development, we partner with startups,
-          businesses, and visionaries to bring their hardware ideas to life — faster and smarter.
-        </p>
-        <a href="contact.html" class="btn btn-primary">Partner With Us</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── SERVICES ── -->
-  <section class="services section" id="services">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">What We Do</div>
-        <h2>Our <span class="highlight">Core Services</span></h2>
-        <p>End-to-end embedded and electronics engineering services tailored for your needs.</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-microchip"></i></div>
-          <h3>Embedded Firmware</h3>
-          <p>Bare-metal & RTOS-based firmware development for microcontrollers and SoCs with optimized performance.</p>
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">What we do</span>
+          <h2>End-to-end product engineering</h2>
+          <p>Focused technical services for startups, product teams and businesses building connected devices.</p>
         </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-network-wired"></i></div>
-          <h3>IoT Product Dev</h3>
-          <p>End-to-end IoT solutions — sensor integration, cloud connectivity, dashboards, and remote monitoring.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-drafting-compass"></i></div>
-          <h3>PCB Design & Layout</h3>
-          <p>Multi-layer PCB schematic capture, layout, DFM review, and Gerber generation for manufacturers.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-flask"></i></div>
-          <h3>Rapid Prototyping</h3>
-          <p>Quick-turn prototype builds to validate your concept before full production commitment.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-robot"></i></div>
-          <h3>Automation Systems</h3>
-          <p>Industrial and home automation systems using PLCs, microcontrollers, and custom control logic.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fa fa-headset"></i></div>
-          <h3>Technical Consulting</h3>
-          <p>Expert guidance on hardware architecture, component selection, cost optimization, and compliance.</p>
+        <div class="card-grid">
+          <article class="service-card" data-reveal><i class="fa-solid fa-code" aria-hidden="true"></i><h3>Embedded Firmware</h3><p>Bare-metal and RTOS firmware for microcontrollers and SoCs, designed for performance and maintainability.</p></article>
+          <article class="service-card" data-reveal><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i><h3>IoT Product Development</h3><p>Sensor integration, secure connectivity, device management, dashboards and remote monitoring.</p></article>
+          <article class="service-card" data-reveal><i class="fa-solid fa-draw-polygon" aria-hidden="true"></i><h3>PCB Design & Layout</h3><p>Schematic capture, multi-layer layout, DFM review and production-ready manufacturing files.</p></article>
+          <article class="service-card" data-reveal><i class="fa-solid fa-flask" aria-hidden="true"></i><h3>Rapid Prototyping</h3><p>Fast proof-of-concept and MVP builds that reduce uncertainty before production investment.</p></article>
+          <article class="service-card" data-reveal><i class="fa-solid fa-gears" aria-hidden="true"></i><h3>Automation Systems</h3><p>Custom control solutions for industrial, commercial and smart-environment applications.</p></article>
+          <article class="service-card" data-reveal><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i><h3>Technical Consulting</h3><p>Clear guidance on architecture, component selection, cost optimization and product readiness.</p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── WHY US ── -->
-  <section class="why section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">Why Nxtbits</div>
-        <h2>Why Choose <span class="highlight">Us</span></h2>
-      </div>
-      <div class="why-grid">
-        <div class="why-item">
-          <div class="why-icon"><i class="fa fa-bolt"></i></div>
-          <h4>Fast Turnaround</h4>
-          <p>We deliver prototypes and MVPs rapidly without compromising quality.</p>
+    <section class="section section-muted" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">NxtBits products</span>
+          <h2>Hardware and software that work together</h2>
+          <p>Explore our product platforms, designed to accelerate connected-device deployments.</p>
         </div>
-        <div class="why-item">
-          <div class="why-icon"><i class="fa fa-shield-halved"></i></div>
-          <h4>Reliable Quality</h4>
-          <p>Rigorous testing and code reviews ensure production-grade output every time.</p>
-        </div>
-        <div class="why-item">
-          <div class="why-icon"><i class="fa fa-handshake"></i></div>
-          <h4>Client-First Approach</h4>
-          <p>We work as your engineering partner, not just a vendor.</p>
-        </div>
-        <div class="why-item">
-          <div class="why-icon"><i class="fa fa-seedling"></i></div>
-          <h4>Startup Friendly</h4>
-          <p>Flexible engagement models that fit early-stage budgets and timelines.</p>
+        <div class="product-paths">
+          <article class="product-path" data-reveal>
+            <i class="fa-solid fa-microchip path-icon" aria-hidden="true"></i>
+            <h3>Hardware Products</h3>
+            <p>Connected gateways, sensing platforms and purpose-built electronics for real deployments.</p>
+            <a href="hardware-products.html">Browse hardware <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="product-path" data-reveal>
+            <i class="fa-solid fa-window-restore path-icon" aria-hidden="true"></i>
+            <h3>Software Products</h3>
+            <p>Device management, monitoring and operational software built around connected products.</p>
+            <a href="software-products.html">Browse software <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── CTA BANNER ── -->
-  <section class="cta-banner">
-    <div class="container cta-inner">
-      <h2>Have a Project in Mind?</h2>
-      <p>Let's build something great together. Reach out today.</p>
-      <a href="contact.html" class="btn btn-white">Contact Us <i class="fa fa-arrow-right"></i></a>
-    </div>
-  </section>
+    <section class="cta">
+      <div class="container">
+        <h2>Have a product idea in mind?</h2>
+        <p>Let’s turn it into something dependable, useful and ready to grow.</p>
+        <a class="btn btn-primary" href="contact.html">Talk to our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+  </main>
 
-  <!-- ── FOOTER ── -->
   <footer class="footer">
     <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <span class="logo-n">Nxt</span><span class="logo-b">Bits</span>
-          <span class="logo-tag">Innovations</span>
-        </a>
-        <p>Engineering tomorrow's embedded products, today.</p>
-        <div class="social-links">
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-      <div class="footer-links">
-        <h5>Quick Links</h5>
-        <a href="index.html">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-links">
-        <h5>Services</h5>
-        <a href="#">Embedded Firmware</a>
-        <a href="#">IoT Development</a>
-        <a href="#">PCB Design</a>
-        <a href="#">Prototyping</a>
-      </div>
-      <div class="footer-contact">
-        <h5>Get In Touch</h5>
-        <p><i class="fa fa-envelope"></i> info@nxtbits.com</p>
-        <p><i class="fa fa-phone"></i> +94761745051</p>
-        <p><i class="fa fa-location-dot"></i> Colombo, SriLanka</p>
-      </div>
+      <div class="footer-brand"><a class="logo" href="index.html"><span>Nxt</span><span class="logo-mark">Bits</span><span class="logo-tag">Innovations</span></a><p>Engineering tomorrow’s connected products, today.</p></div>
+      <div><h3>Company</h3><div class="footer-links"><a href="index.html">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="contact.html">Contact</a></div></div>
+      <div><h3>Products</h3><div class="footer-links"><a href="hardware-products.html">Hardware Products</a><a href="software-products.html">Software Products</a></div></div>
+      <div class="footer-contact"><h3>Get in touch</h3><p><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@nxtbits.com</p><p><i class="fa-solid fa-phone" aria-hidden="true"></i> +94 76 174 5051</p><p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Colombo, Sri Lanka</p></div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 Nxtbits Innovations. All rights reserved.</p>
-    </div>
+    <div class="footer-bottom"><div class="container"><p>© 2026 NxtBits Innovations. All rights reserved.</p></div></div>
   </footer>
-
-  <script src="js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

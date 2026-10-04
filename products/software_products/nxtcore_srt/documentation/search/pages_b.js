@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['call_20framework_0',['5. Secure System Call Framework',['../md_docs_2architecture.html#autotoc_md71',1,'']]],
+  ['calls_1',['11. System Calls',['../md_docs_2overview.html#autotoc_md38',1,'']]],
+  ['categories_2',['6. Configuration Categories',['../md_docs_2configuration.html#autotoc_md121',1,'']]],
+  ['clear_20names_3',['Clear names',['../md_docs_2configuration.html#autotoc_md123',1,'']]],
+  ['communication_4',['8. Inter-Task Communication',['../md_docs_2overview.html#autotoc_md31',1,'']]],
+  ['completed_5',['Completed',['../md_docs_2architecture.html#autotoc_md60',1,'']]],
+  ['completed_20components_6',['Completed Components',['../md_docs_2architecture.html#autotoc_md58',1,'']]],
+  ['completed_20features_7',['Completed Features',['../md_docs_2architecture.html#autotoc_md80',1,'']]],
+  ['components_8',['Completed Components',['../md_docs_2architecture.html#autotoc_md58',1,'']]],
+  ['concerns_9',['Separation of concerns',['../md_docs_2overview.html#autotoc_md48',1,'']]],
+  ['configurability_10',['Configurability',['../md_docs_2overview.html#autotoc_md51',1,'']]],
+  ['configuration_11',['Configuration',['../md_docs_2testing.html#autotoc_md145',1,'12. Test Configuration'],['../md_docs_2overview.html#autotoc_md46',1,'16. Configuration'],['../md_docs_2configuration.html#autotoc_md120',1,'5. Generated Configuration'],['../md_docs_2configuration.html#autotoc_md129',1,'9. Module Configuration'],['../md_docs_2index.html#autotoc_md7',1,'Configuration'],['../md_docs_2configuration.html',1,'NxtCore-SRT Configuration']]],
+  ['configuration_20categories_12',['6. Configuration Categories',['../md_docs_2configuration.html#autotoc_md121',1,'']]],
+  ['configuration_20file_13',['4. Configuration File',['../md_docs_2configuration.html#autotoc_md119',1,'']]],
+  ['configuration_20flow_14',['2. Configuration Flow',['../md_docs_2configuration.html#autotoc_md117',1,'']]],
+  ['configuration_20option_15',['8. Adding a New Configuration Option',['../md_docs_2configuration.html#autotoc_md128',1,'']]],
+  ['configuration_20principles_16',['7. Configuration Principles',['../md_docs_2configuration.html#autotoc_md122',1,'']]],
+  ['configuration_20validation_17',['11. Configuration Validation',['../md_docs_2configuration.html#autotoc_md131',1,'']]],
+  ['context_20switching_18',['6. Context Switching',['../md_docs_2overview.html#autotoc_md26',1,'']]],
+  ['core_19',['1. Kernel Core',['../md_docs_2architecture.html#autotoc_md59',1,'']]],
+  ['core_20features_20',['Core Features',['../md_docs_2index.html#autotoc_md3',1,'']]],
+  ['cortex_20m_20port_20layer_21',['4. ARM Cortex-M Port Layer',['../md_docs_2architecture.html#autotoc_md68',1,'']]],
+  ['current_20kernel_20object_20hierarchy_22',['12. Current Kernel Object Hierarchy',['../md_docs_2architecture.html#autotoc_md95',1,'']]],
+  ['current_20project_20status_23',['Current Project Status',['../md_docs_2architecture.html#autotoc_md97',1,'']]]
+];

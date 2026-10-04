@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['nxt_5fapi_5fstatus_5ft_0',['nxt_api_status_t',['../nxt__api_8h.html#ad041b96e9e4214a60bc6151661a51b04',1,'nxt_api.h']]],
+  ['nxt_5fevent_5fflags_5fbits_5ft_1',['nxt_event_flags_bits_t',['../nxt__event__flags_8h.html#a85d0735a67a3bdd81838d02f432738f0',1,'nxt_event_flags.h']]],
+  ['nxt_5flist_5fnode_5ft_2',['nxt_list_node_t',['../nxt__list_8h.html#ac1476d4ccca7bb1cd9be6e1cc699855a',1,'nxt_list.h']]],
+  ['nxt_5fmempool_5fnode_5ft_3',['nxt_mempool_node_t',['../nxt__mempool_8c.html#a7aa1f8cc2977f167e51749063a5af929',1,'nxt_mempool.c']]],
+  ['nxt_5fpriority_5ft_4',['nxt_priority_t',['../nxt__priority_8h.html#a38b1fa415741f338465d5a68d757f80a',1,'nxt_priority.h']]],
+  ['nxt_5fsyscall_5ffn_5ft_5',['nxt_syscall_fn_t',['../nxt__syscall__priv_8h.html#a7570526d18fd083f394f6810949de118',1,'nxt_syscall_priv.h']]],
+  ['nxt_5fsystem_5fcpu_5fstats_5ft_6',['nxt_system_cpu_stats_t',['../nxt__cpu__stats_8h.html#ab655acfb68982714f529068cdeb8415b',1,'nxt_cpu_stats.h']]],
+  ['nxt_5ftask_5fcpu_5fstats_5ft_7',['nxt_task_cpu_stats_t',['../nxt__cpu__stats_8h.html#a5720ad22ea29e5473127384307467162',1,'nxt_cpu_stats.h']]],
+  ['nxt_5ftcb_5ft_8',['nxt_tcb_t',['../nxt__tcb_8h.html#a5d1d88532cec3da6bf0f190f8e2b8bad',1,'nxt_tcb.h']]],
+  ['nxt_5ftest_5fcommand_5fhandler_5ft_9',['nxt_test_command_handler_t',['../nxt__test__command_8c.html#ada1afed044c6e2d98c570a08ffb1e3d4',1,'nxt_test_command.c']]],
+  ['nxt_5ftest_5ffunc_5ft_10',['nxt_test_func_t',['../nxt__test_8h.html#a440ab4c38a48890f74a46bb8b3dbd738',1,'nxt_test.h']]],
+  ['nxt_5ftest_5ftask_5fentry_5ft_11',['nxt_test_task_entry_t',['../nxt__test__task_8h.html#af2a3aab37a649988397a955e67e1145b',1,'nxt_test_task.h']]],
+  ['nxt_5ftimeout_5fcallback_5ft_12',['nxt_timeout_callback_t',['../nxt__timeout_8h.html#ab6d7cbaf827b8a5dc250098bc0314d9d',1,'nxt_timeout.h']]],
+  ['nxt_5ftimeout_5ft_13',['nxt_timeout_t',['../nxt__timeout_8h.html#a6ea06a33814b5cff3fb60dbaa76e8827',1,'nxt_timeout.h']]],
+  ['nxt_5ftimer_5fcallback_5ft_14',['nxt_timer_callback_t',['../nxt__timer_8h.html#a3d432df9af8baf3ae47dda4551924cbb',1,'nxt_timer.h']]],
+  ['nxt_5ftimer_5ft_15',['nxt_timer_t',['../nxt__timer_8h.html#a84588260edcf0f66f0e14234edcab68f',1,'nxt_timer.h']]],
+  ['nxt_5ftrace_5fcommand_5fhandler_5ft_16',['nxt_trace_command_handler_t',['../nxt__trace__command_8h.html#ac1bd13f752ec564e6b33b326e0f6a991',1,'nxt_trace_command.h']]]
+];

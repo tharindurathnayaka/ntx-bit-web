@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['name_0',['name',['../structnxt__object__header__t.html#a0bb4b7f8d30ba6bab7493468f184da72',1,'nxt_object_header_t::name'],['../structnxt__task__create__params__t.html#ac411be9b292e55d2bdaa1be9ba3b8765',1,'nxt_task_create_params_t::name'],['../structnxt__channel__rtt__buffer__t.html#a8d044516c1f3e3220fbd9e3e097f82d6',1,'nxt_channel_rtt_buffer_t::name'],['../structnxt__channel__ops__t.html#abad3e50f293d1222fea82f7c50af28b9',1,'nxt_channel_ops_t::name'],['../structnxt__test__t.html#a8d5feb128f55d55494114d5c710a9bae',1,'nxt_test_t::name']]],
+  ['next_1',['next',['../structnxt__mempool__node.html#a39cf66051dffdc3e2f66b545f09be316',1,'nxt_mempool_node::next'],['../structnxt__list__node.html#a56c3fa42ebc5b39fc020e0431772280a',1,'nxt_list_node::next']]],
+  ['next_5ftcb_2',['next_tcb',['../structnxt__scheduler__control__t.html#a3dc3556ea26027c9a0f4050f7033c3f8',1,'nxt_scheduler_control_t']]],
+  ['node_3',['node',['../structnxt__timeout.html#a450a004816fbbf982d264495f512b059',1,'nxt_timeout']]],
+  ['nxt_5factive_5fscheduler_5fpolicy_4',['nxt_active_scheduler_policy',['../nxt__scheduler__policy_8c.html#a0e11bb2caed0afa607b82e81d6620eb0',1,'nxt_active_scheduler_policy:&#160;nxt_scheduler_policy.c'],['../nxt__scheduler__policy_8h.html#a0e11bb2caed0afa607b82e81d6620eb0',1,'nxt_active_scheduler_policy:&#160;nxt_scheduler_policy.c']]],
+  ['nxt_5fchannel_5finitialized_5',['nxt_channel_initialized',['../nxt__channel_8c.html#a0e6f3615788846205b2a33626acd02ba',1,'nxt_channel.c']]],
+  ['nxt_5fchannel_5frtt_6',['nxt_channel_rtt',['../nxt__channel__rtt_8c.html#a9e8df607c293bd8b7d1d9a1aa4c29981',1,'nxt_channel_rtt:&#160;nxt_channel_rtt.c'],['../nxt__channel__rtt_8h.html#a9e8df607c293bd8b7d1d9a1aa4c29981',1,'nxt_channel_rtt:&#160;nxt_channel_rtt.c'],['../nxt__channel_8c.html#a9e8df607c293bd8b7d1d9a1aa4c29981',1,'nxt_channel_rtt:&#160;nxt_channel_rtt.c']]],
+  ['nxt_5fchannel_5frtt_5fops_7',['nxt_channel_rtt_ops',['../nxt__channel__rtt_8c.html#a685ecf6d8afcf3a3d08350f7da97be53',1,'nxt_channel_rtt_ops:&#160;nxt_channel_rtt.c'],['../nxt__channel_8c.html#a685ecf6d8afcf3a3d08350f7da97be53',1,'nxt_channel_rtt_ops:&#160;nxt_channel.c']]],
+  ['nxt_5fchannel_5ftable_8',['nxt_channel_table',['../nxt__channel_8c.html#a0b7c496f2dbdd3d52df186f24b2b0784',1,'nxt_channel.c']]],
+  ['nxt_5fcurrent_5ftcb_9',['nxt_current_tcb',['../nxt__scheduler_8c.html#a9abc2ad65268264e53f5783bed890a46',1,'nxt_scheduler.c']]],
+  ['nxt_5fnext_5ftcb_10',['nxt_next_tcb',['../nxt__scheduler_8c.html#ad8687d50db299249d49be0e349967a07',1,'nxt_scheduler.c']]],
+  ['nxt_5fobject_5fid_5fcounter_11',['nxt_object_id_counter',['../nxt__object_8c.html#a6054a1f8bca51d1eb43b10b01004dfb0',1,'nxt_object.c']]],
+  ['nxt_5fpolicy_5fedf_12',['nxt_policy_edf',['../nxt__policy__edf_8c.html#a6f3c1d4981280faf9d804e68a31144cb',1,'nxt_policy_edf.c']]],
+  ['nxt_5fpolicy_5ffixed_5fpriority_13',['nxt_policy_fixed_priority',['../nxt__policy__fixed__priority_8c.html#a66ce57ed349b6db474e68e010718a1c2',1,'nxt_policy_fixed_priority.c']]],
+  ['nxt_5fpolicy_5fpriority_5frr_14',['nxt_policy_priority_rr',['../nxt__scheduler__policy_8c.html#aeb049fc730b0e2edfc6498075b304ba3',1,'nxt_policy_priority_rr:&#160;nxt_policy_priority_rr.c'],['../nxt__policy__priority__rr_8c.html#aeb049fc730b0e2edfc6498075b304ba3',1,'nxt_policy_priority_rr:&#160;nxt_policy_priority_rr.c']]],
+  ['nxt_5fpolicy_5frms_15',['nxt_policy_rms',['../nxt__policy__rms_8c.html#a730160355f10214b7161c59cfee65890',1,'nxt_policy_rms.c']]],
+  ['nxt_5ftick_16',['nxt_tick',['../nxt__kernel_8c.html#a301a18d235dfd14570d8dfda7f8bfeb4',1,'nxt_kernel.c']]],
+  ['nxt_5ftrace_5fcommand_5ftable_17',['nxt_trace_command_table',['../nxt__trace__command_8c.html#a4b4c50912e99434e7eecd505c85fdbae',1,'nxt_trace_command.c']]],
+  ['nxt_5ftrace_5fevent_5ft_18',['nxt_trace_event_t',['../nxt__trace_8h.html#a680262bd51f385c259b3034a4dca4666',1,'nxt_trace.h']]],
+  ['nxt_5ftrace_5fitm_5fbackend_19',['nxt_trace_itm_backend',['../nxt__channel__itm_8c.html#a23ac55f4f1cb1a58ebe87b9fe3e275df',1,'nxt_channel_itm.c']]],
+  ['nxt_5ftrace_5flast_5fsequence_20',['nxt_trace_last_sequence',['../nxt__trace__command_8c.html#a50d6c2a9dd754ef9081a6506f4bd5663',1,'nxt_trace_command.c']]],
+  ['nxt_5ftrace_5fresponse_21',['nxt_trace_response',['../nxt__trace__command_8c.html#a7ce62126a7f5184a374a2239aedaf412',1,'nxt_trace_command.c']]]
+];

@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['param_0',['param',['../structnxt__test__command__t.html#a17e360637a32da02c3fe970ebfe33b16',1,'nxt_test_command_t']]],
+  ['param0_1',['param0',['../structnxt__channel__rtt__command__t.html#a487920a32034e3d5d025a2df253ba5f0',1,'nxt_channel_rtt_command_t::param0'],['../structnxt__trace__command__t.html#a26a8b1abdbe746767a64311987103989',1,'nxt_trace_command_t::param0']]],
+  ['param1_2',['param1',['../structnxt__channel__rtt__command__t.html#a811a325af23034792ab7801760249b84',1,'nxt_channel_rtt_command_t::param1'],['../structnxt__trace__command__t.html#a11d5a290a4a5631e12daf4e2fcd0b196',1,'nxt_trace_command_t::param1']]],
+  ['passed_3',['passed',['../structnxt__test__response__t_1_1_0fstruct_0e_8data_8stats.html#a5933052655f7df8de1deae01c6e77922',1,'nxt_test_response_t::[struct].data.stats']]],
+  ['payload_4',['payload',['../structnxt__trace__message__t.html#adcdc67d9e9a0298b5fd81570a743d888',1,'nxt_trace_message_t']]],
+  ['payload_5flength_5',['payload_length',['../structnxt__trace__message__header__t.html#a1500a3d0aae528c89ded5277bf74fe19',1,'nxt_trace_message_header_t']]],
+  ['pc_6',['pc',['../structnxt__cpu__context__t.html#aa925ffc84a9368819aef6c6e7a4b0bb4',1,'nxt_cpu_context_t']]],
+  ['peak_7',['peak',['../structnxt__test__task__stats__t.html#a9fa09eca1549a297c5cb85418771427f',1,'nxt_test_task_stats_t']]],
+  ['peak_5fused_8',['peak_used',['../structnxt__queue__stats__t.html#a3d5dad05f361bb2e5ae08a19cec75b78',1,'nxt_queue_stats_t']]],
+  ['peak_5fused_5fblocks_9',['peak_used_blocks',['../structnxt__mempool__stats__t.html#a3fda2254acc4353b298277a705baf411',1,'nxt_mempool_stats_t']]],
+  ['pending_5fsyscall_10',['pending_syscall',['../structnxt__tcb.html#a98bb8814b7be2a769a6e9749b11bd4f7',1,'nxt_tcb']]],
+  ['period_11',['period',['../structnxt__tcb.html#a3bc701637dc9ff49ceda1fda129d4e15',1,'nxt_tcb']]],
+  ['period_5ftick_12',['period_tick',['../structnxt__timer.html#a747372080e672a074365a3deb60e7eda',1,'nxt_timer::period_tick'],['../structnxt__timer__create__params__t.html#a12d8a57c27b0ddb70fa4e105c707c52e',1,'nxt_timer_create_params_t::period_tick']]],
+  ['periodic_5ftimer_13',['periodic_timer',['../test__timer_8c.html#a4723a2501d504ac18bee5d8a49c54228',1,'test_timer.c']]],
+  ['permission_14',['permission',['../structnxt__task__create__params__t.html#aed4bd92a45a8e260f8fefed0f07cc4e5',1,'nxt_task_create_params_t']]],
+  ['permissions_15',['permissions',['../structnxt__object__header__t.html#a573c27048bb4d34c882874a3cdff721c',1,'nxt_object_header_t::permissions'],['../structnxt__syscall__entry__t.html#ac04df6ef27ed1134e05ef13f2247edaa',1,'nxt_syscall_entry_t::permissions']]],
+  ['prev_16',['prev',['../structnxt__list__node.html#accfd3f848dd2811265cd589ca96102ca',1,'nxt_list_node']]],
+  ['primask_17',['primask',['../structnxt__cpu__context__t.html#aa274f1d086d4cf214e4c94598bfd60fe',1,'nxt_cpu_context_t']]],
+  ['priority_18',['priority',['../structnxt__task__create__params__t.html#ab4bac745771628c36555eaa5f99f3cc2',1,'nxt_task_create_params_t::priority'],['../structnxt__tcb.html#ac23f36319722ed8a076129fc56935b9e',1,'nxt_tcb::priority']]],
+  ['privilege_19',['privilege',['../structnxt__object__header__t.html#ae75fcb56f4baa6664ed3719a8f5e6227',1,'nxt_object_header_t::privilege'],['../structnxt__task__create__params__t.html#a6240e37466478123507a3137d280cb9a',1,'nxt_task_create_params_t::privilege'],['../structnxt__syscall__entry__t.html#ad93531d7553d4634cdfec39ae3d3af01',1,'nxt_syscall_entry_t::privilege']]],
+  ['psp_20',['psp',['../structnxt__cpu__context__t.html#a63ebd3907c752b107d67fbc54e69ecf6',1,'nxt_cpu_context_t']]]
+];

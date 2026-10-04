@@ -1,215 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact Us – Nxtbits Innovations</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact NxtBits Innovations about embedded, IoT, electronics and software product engineering.">
+  <title>Contact Us | NxtBits Innovations</title>
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
-
-  <!-- ── NAVBAR ── -->
-  <header class="navbar" id="navbar">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="navbar solid" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-n">Nxt</span><span class="logo-b">bits</span>
-        <span class="logo-tag">Innovations</span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="index.html">Home</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#services">Services</a>
-        <a href="contact.html" class="active">Contact Us</a>
+      <a class="logo" href="index.html" aria-label="NxtBits Innovations home"><span>Nxt</span><span class="logo-mark">Bits</span><span class="logo-tag">Innovations</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="index.html#about">About</a><a class="nav-link" href="index.html#services">Services</a>
+        <div class="nav-dropdown"><button class="nav-trigger" type="button" aria-expanded="false" aria-haspopup="true">Products <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><div class="dropdown-menu"><a href="hardware-products.html"><i class="fa-solid fa-microchip" aria-hidden="true"></i>Hardware Products</a><a href="software-products.html"><i class="fa-solid fa-code" aria-hidden="true"></i>Software Products</a></div></div>
+        <a class="nav-link active" href="contact.html" aria-current="page">Contact Us</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="hamburger" type="button" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <!-- ── PAGE HERO ── -->
-  <section class="page-hero">
-    <div class="container">
-      <div class="section-label">Reach Out</div>
-      <h1>Let's <span class="highlight">Connect</span></h1>
-      <p>Whether you have a project, a question, or just want to say hello — we'd love to hear from you.</p>
-    </div>
-  </section>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container"><span class="eyebrow">Start a conversation</span><h1>Let’s build what’s <span class="accent">next</span>.</h1><p>Tell us about the product, system or technical challenge you are working on. We’ll help you find a practical next step.</p></div>
+    </section>
 
-  <!-- ── CONTACT SECTION ── -->
-  <section class="contact-section section">
-    <div class="container contact-grid">
-
-      <!-- Contact Form -->
-      <div class="contact-form-wrap">
-        <h2>Send Us a Message</h2>
-        <form id="contactForm" class="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="firstName">First Name *</label>
-              <input type="text" id="firstName" name="firstName" placeholder="Kavindu" required/>
-              <span class="error-msg" id="firstNameError"></span>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-panel">
+          <h2>Send us a message</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group"><label for="firstName">First name *</label><input id="firstName" name="firstName" autocomplete="given-name" required><span class="field-error" id="firstNameError"></span></div>
+              <div class="form-group"><label for="lastName">Last name *</label><input id="lastName" name="lastName" autocomplete="family-name" required><span class="field-error" id="lastNameError"></span></div>
             </div>
-            <div class="form-group">
-              <label for="lastName">Last Name *</label>
-              <input type="text" id="lastName" name="lastName" placeholder="Jayawardhana" required/>
-              <span class="error-msg" id="lastNameError"></span>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" name="email" placeholder="kavindu@example.com" required/>
-            <span class="error-msg" id="emailError"></span>
-          </div>
-          <div class="form-group">
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" placeholder="+94 xxxxxxxxx"/>
-          </div>
-          <div class="form-group">
-            <label for="service">Service Interested In</label>
-            <select id="service" name="service">
-              <option value="">-- Select a Service --</option>
-              <option>Embedded Firmware</option>
-              <option>IoT Product Development</option>
-              <option>PCB Design & Layout</option>
-              <option>Rapid Prototyping</option>
-              <option>Automation Systems</option>
-              <option>Technical Consulting</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Message *</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project or inquiry..." required></textarea>
-            <span class="error-msg" id="messageError"></span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <i class="fa fa-paper-plane"></i> Send Message
-          </button>
-          <div class="form-success" id="formSuccess">
-            <i class="fa fa-circle-check"></i>
-            Thank you! We'll get back to you within 24 hours.
-          </div>
-        </form>
-      </div>
-
-      <!-- Contact Info -->
-      <div class="contact-info">
-        <h2>Contact Information</h2>
-        <p class="contact-intro">We're based in India and available for remote collaborations worldwide. Reach us through any of the channels below.</p>
-
-        <div class="info-cards">
-          <div class="info-card">
-            <div class="info-icon"><i class="fa fa-envelope"></i></div>
-            <div>
-              <h4>Email Us</h4>
-              <a href="mailto:info@nxtbits.com">info@nxtbits.com</a><br/>
-            </div>
-          </div>
-          <div class="info-card">
-            <div class="info-icon"><i class="fa fa-phone"></i></div>
-            <div>
-              <h4>Call Us</h4>
-              <a href="tel:+910000000000">+94 761745041</a>
-              <p>Mon – Sat, 9 AM – 6 PM IST</p>
-            </div>
-          </div>
-          <div class="info-card">
-            <div class="info-icon"><i class="fa fa-location-dot"></i></div>
-            <div>
-              <h4>Location</h4>
-              <p>SriLanka</p>
-              <p>Remote-first · Available worldwide</p>
-            </div>
-          </div>
+            <div class="form-group"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required><span class="field-error" id="emailError"></span></div>
+            <div class="form-group"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+94 7X XXX XXXX"></div>
+            <div class="form-group"><label for="interest">How can we help?</label><select id="interest" name="interest"><option value="">Select a topic</option><option>Hardware product</option><option>Software product</option><option>Embedded firmware</option><option>IoT product development</option><option>PCB design and layout</option><option>Rapid prototyping</option><option>Automation system</option><option>Technical consulting</option><option>Other</option></select></div>
+            <div class="form-group"><label for="message">Message *</label><textarea id="message" name="message" rows="6" required placeholder="Share a little about your requirement, target timeline and current stage."></textarea><span class="field-error" id="messageError"></span></div>
+            <button class="btn btn-primary btn-full" type="submit"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Send message</button>
+            <div class="form-notice" id="formNotice" role="status" tabindex="-1">Thanks—your message is ready. Connect this form to your preferred form service before production to receive submissions.</div>
+          </form>
         </div>
 
-        <div class="contact-social">
-          <h4>Follow Us</h4>
-          <div class="social-links">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <div>
+          <span class="eyebrow">Contact details</span>
+          <h2>Engineering support, wherever you are.</h2>
+          <p class="contact-intro">We are based in Sri Lanka and collaborate remotely with teams worldwide.</p>
+          <div class="info-list">
+            <div class="info-item"><i class="fa-solid fa-envelope" aria-hidden="true"></i><div><h3>Email us</h3><a href="mailto:info@nxtbits.com">info@nxtbits.com</a></div></div>
+            <div class="info-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><div><h3>Call us</h3><a href="tel:+94761745051">+94 76 174 5051</a><p>Monday–Saturday, 9:00–18:00 Sri Lanka time</p></div></div>
+            <div class="info-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><h3>Location</h3><p>Colombo, Sri Lanka</p><p>Remote-first · Available worldwide</p></div></div>
           </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- ── FAQ ── -->
-  <section class="faq section">
-    <div class="container">
-      <div class="section-header">
-        <div class="section-label">FAQ</div>
-        <h2>Common <span class="highlight">Questions</span></h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-question">What industries do you serve? <i class="fa fa-chevron-down"></i></button>
-          <div class="faq-answer"><p>We work across industrial automation, consumer electronics, healthcare devices, agriculture (AgriTech), smart home, and automotive IoT domains.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question">Do you work with international clients? <i class="fa fa-chevron-down"></i></button>
-          <div class="faq-answer"><p>Absolutely! We are a remote-first company and collaborate with clients globally across time zones.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question">How quickly can you start on a project? <i class="fa fa-chevron-down"></i></button>
-          <div class="faq-answer"><p>Once requirements are finalized, we can typically onboard and begin within 1–2 business days.</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-question">Do you provide NDA and IP protection? <i class="fa fa-chevron-down"></i></button>
-          <div class="faq-answer"><p>Yes, we sign NDAs before any project discussion and ensure full IP rights are transferred to you upon project completion.</p></div>
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">FAQ</span><h2>Common questions</h2></div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">What industries do you support?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>We work across industrial automation, consumer electronics, agriculture, smart environments and connected-device applications.</p></div></div>
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Do you work with international clients?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Yes. Our remote-first workflow is designed to support clear collaboration across locations and time zones.</p></div></div>
+          <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Can you support both hardware and software?<i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><div class="faq-answer"><p>Yes. We can handle individual workstreams or combine electronics, firmware, connectivity, cloud services and user-facing software.</p></div></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ── FOOTER ── -->
   <footer class="footer">
     <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <span class="logo-n">Nxt</span><span class="logo-b">bits</span>
-          <span class="logo-tag">Innovations</span>
-        </a>
-        <p>Engineering tomorrow's embedded products, today.</p>
-        <div class="social-links">
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        </div>
-      </div>
-      <div class="footer-links">
-        <h5>Quick Links</h5>
-        <a href="index.html">Home</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#services">Services</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-links">
-        <h5>Services</h5>
-        <a href="#">Embedded Firmware</a>
-        <a href="#">IoT Development</a>
-        <a href="#">PCB Design</a>
-        <a href="#">Prototyping</a>
-      </div>
-      <div class="footer-contact">
-        <h5>Get In Touch</h5>
-        <p><i class="fa fa-envelope"></i> info@nxtbits.com</p>
-        <p><i class="fa fa-phone"></i> +94 761745041</p>
-        <p><i class="fa fa-location-dot"></i> Colombo, SriLanka</p>
-      </div>
+      <div class="footer-brand"><a class="logo" href="index.html"><span>Nxt</span><span class="logo-mark">Bits</span><span class="logo-tag">Innovations</span></a><p>Engineering tomorrow’s connected products, today.</p></div>
+      <div><h3>Company</h3><div class="footer-links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="contact.html">Contact</a></div></div>
+      <div><h3>Products</h3><div class="footer-links"><a href="hardware-products.html">Hardware Products</a><a href="software-products.html">Software Products</a></div></div>
+      <div class="footer-contact"><h3>Get in touch</h3><p><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@nxtbits.com</p><p><i class="fa-solid fa-phone" aria-hidden="true"></i> +94 76 174 5051</p><p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Colombo, Sri Lanka</p></div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 Nxtbits Innovations. All rights reserved.</p>
-    </div>
+    <div class="footer-bottom"><div class="container"><p>© 2026 NxtBits Innovations. All rights reserved.</p></div></div>
   </footer>
-
-  <script src="js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "type": "hardware",
+      "slug": "nxtedge-iot-gateway",
+      "source": "products/hardware_products/nxtedge_iot_gateway/product.md",
+      "documentation": {
+        "available": false,
+        "path": null
+      },
+      "open_source": false,
+      "github_url": null
+    },
+    {
+      "type": "hardware",
+      "slug": "sensenode-environment-monitor",
+      "source": "products/hardware_products/sensenode_environment_monitor/product.md",
+      "documentation": {
+        "available": false,
+        "path": null
+      },
+      "open_source": false,
+      "github_url": null
+    },
+    {
+      "type": "software",
+      "slug": "devicehub-control-suite",
+      "source": "products/software_products/devicehub_control_suite/product.md",
+      "documentation": {
+        "available": false,
+        "path": null
+      },
+      "open_source": false,
+      "github_url": null
+    },
+    {
+      "type": "software",
+      "slug": "insightflow-monitoring",
+      "source": "products/software_products/insightflow_monitoring/product.md",
+      "documentation": {
+        "available": false,
+        "path": null
+      },
+      "open_source": false,
+      "github_url": null
+    },
+    {
+      "type": "software",
+      "slug": "nxtcore-srt",
+      "source": "products/software_products/nxtcore_srt/product.md",
+      "documentation": {
+        "available": true,
+        "path": "products/software_products/nxtcore_srt/documentation/index.html"
+      },
+      "open_source": true,
+      "github_url": "https://github.com/Pankaja-Suganda/NxtCore-SRT"
+    }
+  ]
+}
