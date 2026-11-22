@@ -21,11 +21,20 @@ const ProductData = (() => {
       metadata[key] = value;
     });
 
-    metadata.gallery = metadata.gallery
-      ? metadata.gallery.split('|').map((item) => item.trim()).filter(Boolean)
+    const parseList = (value) => value
+      ? value.split('|').map((item) => item.trim()).filter(Boolean)
       : [];
+    metadata.gallery = parseList(metadata.gallery);
+    metadata.gallery_alts = parseList(metadata.gallery_alts);
     metadata.order = Number(metadata.order || 999);
     return { metadata, body: match[2].trim() };
+  };
+
+  const safeUrl = (value) => {
+    const url = String(value || '').trim();
+    if (/^(?:https?:|mailto:|tel:|\/|\.?\.\/|#)/i.test(url)) return url;
+    if (/^[a-z0-9_./-]+(?:[?#][^\s]*)?$/i.test(url)) return url;
+    return '#';
   };
 
   const inlineMarkdown = (value) => {
@@ -34,8 +43,7 @@ const ProductData = (() => {
     html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
     html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
     html = html.replace(/\[([^\]]+)]\(([^)]+)\)/g, (_, label, href) => {
-      const safeHref = /^(https?:|mailto:|tel:|\/|\.|#)/i.test(href) ? href : '#';
-      return `<a class="text-link" href="${escapeHtml(safeHref)}">${label}</a>`;
+      return `<a class="text-link" href="${escapeHtml(safeUrl(href))}">${label}</a>`;
     });
     return html;
   };
@@ -51,6 +59,16 @@ const ProductData = (() => {
     while (index < lines.length) {
       const line = lines[index].trim();
       if (!line) { index += 1; continue; }
+
+      const image = line.match(/^!\[([^\]]+)]\((\S+?)(?:\s+["']([^"']+)["'])?\)$/);
+      if (image) {
+        const caption = image[3]
+          ? `<figcaption>${inlineMarkdown(image[3])}</figcaption>`
+          : '';
+        output.push(`<figure class="markdown-image"><img src="${escapeHtml(safeUrl(image[2]))}" alt="${escapeHtml(image[1])}" loading="lazy">${caption}</figure>`);
+        index += 1;
+        continue;
+      }
 
       const heading = line.match(/^(#{2,4})\s+(.+)$/);
       if (heading) {
@@ -95,7 +113,7 @@ const ProductData = (() => {
 
       const paragraph = [line];
       index += 1;
-      while (index < lines.length && lines[index].trim() && !/^(#{2,4})\s|^[-*]\s|^\d+\.\s|^>\s/.test(lines[index].trim())) {
+      while (index < lines.length && lines[index].trim() && !/^(#{2,4})\s|^[-*]\s|^\d+\.\s|^>\s|^!\[[^\]]+]\(/.test(lines[index].trim())) {
         if (index + 1 < lines.length && isTableDivider(lines[index + 1])) break;
         paragraph.push(lines[index].trim());
         index += 1;
@@ -141,7 +159,7 @@ const renderCatalog = async () => {
     grid.innerHTML = products.map(({ metadata }) => `
       <article class="product-card" data-reveal>
         <a class="product-card-image" href="product.html?type=${encodeURIComponent(type)}&slug=${encodeURIComponent(metadata.slug)}" aria-label="View ${ProductData.escapeHtml(metadata.title)}">
-          <img src="${ProductData.escapeHtml(metadata.card_image)}" alt="${ProductData.escapeHtml(metadata.image_alt || metadata.title)}" loading="lazy" width="640" height="400">
+          <img src="${ProductData.escapeHtml(metadata.card_image)}" alt="${ProductData.escapeHtml(metadata.card_image_alt || metadata.title)}" loading="lazy" width="640" height="400">
         </a>
         <div class="product-card-body">
           <span class="product-type">${ProductData.escapeHtml(metadata.category || type)}</span>
@@ -179,7 +197,7 @@ const renderProductDetail = async () => {
     const listPage = `${type}-products.html`;
     const typeLabel = type === 'hardware' ? 'Hardware products' : 'Software products';
     const gallery = metadata.gallery.length
-      ? `<div class="gallery">${metadata.gallery.map((image, index) => `<img src="${ProductData.escapeHtml(image)}" alt="${ProductData.escapeHtml(metadata.title)} product view ${index + 1}" loading="lazy">`).join('')}</div>`
+      ? `<section class="product-gallery" aria-labelledby="productGalleryTitle"><h2 id="productGalleryTitle">Product gallery</h2><div class="gallery">${metadata.gallery.map((image, index) => `<img src="${ProductData.escapeHtml(image)}" alt="${ProductData.escapeHtml(metadata.gallery_alts[index] || `${metadata.title} product view ${index + 1}`)}" loading="lazy">`).join('')}</div></section>`
       : '';
     const resourceLinks = [];
     if (entry.documentation?.available && entry.documentation.path) {
@@ -200,7 +218,7 @@ const renderProductDetail = async () => {
         </nav>
         <div class="product-hero-grid">
           <div class="product-detail-image">
-            <img src="${ProductData.escapeHtml(metadata.hero_image || metadata.card_image)}" alt="${ProductData.escapeHtml(metadata.image_alt || metadata.title)}" width="900" height="675">
+            <img src="${ProductData.escapeHtml(metadata.hero_image || metadata.card_image)}" alt="${ProductData.escapeHtml(metadata.hero_image_alt || metadata.title)}" width="900" height="675">
           </div>
           <div class="product-meta">
             <span class="status-pill">${ProductData.escapeHtml(metadata.status || 'Available')}</span>

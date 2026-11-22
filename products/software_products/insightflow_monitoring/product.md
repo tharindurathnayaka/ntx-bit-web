@@ -7,8 +7,10 @@ tagline: Turn live device and sensor data into clear operational decisions.
 summary: A responsive monitoring workspace for telemetry, alerts, trends and reports across connected assets.
 card_image: products/software_products/insightflow_monitoring/images/insightflow-monitoring.svg
 hero_image: products/software_products/insightflow_monitoring/images/insightflow-monitoring.svg
-image_alt: InsightFlow telemetry and analytics dashboard
-gallery: products/software_products/insightflow_monitoring/images/insightflow-alerts.svg
+card_image_alt: InsightFlow monitoring dashboard thumbnail
+hero_image_alt: InsightFlow dashboard showing operational metrics and telemetry trends
+gallery: products/software_products/insightflow_monitoring/images/gallery/insightflow-alerts.svg
+gallery_alts: InsightFlow alert-management workspace with active and resolved events
 order: 2
 ---
 ## Product overview

@@ -7,8 +7,10 @@ tagline: Connect field devices to modern cloud services with one adaptable edge 
 summary: A configurable industrial gateway for protocol translation, secure data collection and resilient edge connectivity.
 card_image: products/hardware_products/nxtedge_iot_gateway/images/nxtedge-gateway.svg
 hero_image: products/hardware_products/nxtedge_iot_gateway/images/nxtedge-gateway.svg
-image_alt: Illustration of the NxtEdge industrial IoT gateway
-gallery: products/hardware_products/nxtedge_iot_gateway/images/nxtedge-architecture.svg
+card_image_alt: NxtEdge industrial IoT gateway product thumbnail
+hero_image_alt: NxtEdge industrial IoT gateway with status indicators and connectivity lines
+gallery: products/hardware_products/nxtedge_iot_gateway/images/gallery/nxtedge-architecture.svg
+gallery_alts: Diagram showing field devices connected through NxtEdge to cloud applications
 order: 1
 ---
 ## Product overview

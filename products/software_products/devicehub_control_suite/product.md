@@ -7,8 +7,10 @@ tagline: Provision, monitor and maintain connected products from one operational
 summary: A device-management application for fleets, configurations, health data and remote operational workflows.
 card_image: products/software_products/devicehub_control_suite/images/devicehub-suite.svg
 hero_image: products/software_products/devicehub_control_suite/images/devicehub-suite.svg
-image_alt: DeviceHub fleet management dashboard interface
-gallery: products/software_products/devicehub_control_suite/images/devicehub-devices.svg
+card_image_alt: DeviceHub Control Suite dashboard thumbnail
+hero_image_alt: DeviceHub fleet-management dashboard with device health and activity information
+gallery: products/software_products/devicehub_control_suite/images/gallery/devicehub-devices.svg
+gallery_alts: DeviceHub device workspace listing online and attention-required devices
 order: 1
 ---
 ## Product overview

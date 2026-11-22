@@ -23,7 +23,8 @@ A dependency-free static website for NxtBits Innovations. It is designed for Git
 |   |       |-- images/
 |   |       `-- documentation/       # Optional generated Doxygen website
 |   |           `-- index.html       # Documentation entry page
-|   `-- templates/                   # Reusable product Markdown templates
+|-- docs/
+|   `-- product-templates/           # Hardware and software Markdown examples
 |-- scripts/validate-products.cjs    # Catalog and resource validator
 |-- index.html                       # Home page
 |-- contact.html                     # Contact page
@@ -52,14 +53,16 @@ node scripts/validate-products.cjs
 ## Add a product
 
 1. Create an underscore-named folder under `products/hardware_products/` or `products/software_products/`.
-2. Copy the appropriate template to the new folder as `product.md`.
+2. Copy the appropriate template from `docs/product-templates/` to the new folder as `product.md`.
 3. Keep the public product `slug` lowercase and hyphenated. The folder must use the equivalent underscore name. For example, `nxtcore-srt` uses `nxtcore_srt/`.
-4. Put every product image inside the product's `images/` directory and update the Markdown front matter paths.
-5. Add the product to `products/catalog.json`.
-6. Set `documentation.available` and `documentation.path`. Use `null` as the path when documentation is unavailable.
-7. For an open-source product, set `open_source` to `true` and provide its HTTPS GitHub repository URL. Otherwise use `false` and `null`.
-8. If Doxygen documentation is available, copy the complete generated website into the product's `documentation/` directory. Its entry point must be `documentation/index.html`.
-9. Run the validator, then test the catalog card, detail page and resource buttons locally.
+4. Put card and hero images inside the product's `images/` directory. Provide separate `card_image_alt` and `hero_image_alt` descriptions.
+5. Put gallery images inside `images/gallery/`. List their paths in `gallery`, separated by `|`, and provide matching `gallery_alts` descriptions in the same order.
+6. Insert an image inside the Markdown body with `![alt text](path "optional caption")`. Store inline content images inside that product's `images/` directory, preferably under `images/content/`.
+7. Add the product to `products/catalog.json`.
+8. Set `documentation.available` and `documentation.path`. Use `null` as the path when documentation is unavailable.
+9. For an open-source product, set `open_source` to `true` and provide its HTTPS GitHub repository URL. Otherwise use `false` and `null`.
+10. If Doxygen documentation is available, copy the complete generated website into the product's `documentation/` directory. Its entry point must be `documentation/index.html`.
+11. Run the validator, then test the catalog card, detail page, gallery, inline images and resource buttons locally.
 
 The manifest is required because a static GitHub Pages site cannot discover directory contents at runtime. Listing and detail content come from each product's Markdown file, while resource availability and links come from `products/catalog.json`.
 
@@ -67,8 +70,10 @@ The manifest is required because a static GitHub Pages site cannot discover dire
 
 Front matter supplies listing and hero content. The Markdown body supplies the full product description. Supported body elements include headings, paragraphs, ordered and unordered lists, blockquotes, links, inline emphasis/code and tables.
 
-The `gallery` field accepts multiple image paths separated by `|`.
+The `gallery` and `gallery_alts` fields accept matching values separated by `|`. Markdown content images must be written on their own line using standard `![alt text](path)` syntax. An optional quoted caption can follow the path.
 
 ## Deployment
 
 Push changes to the branch configured in the repository's GitHub Pages settings. No build command or generated output is required.
+
+Keep the root `.nojekyll` file in the deployed branch. It prevents GitHub Pages from processing the product Markdown front matter with Jekyll, allowing `products.js` to fetch the original `.md` files at runtime. After deployment, verify that `/products/catalog.json` and one product `/product.md` URL both return HTTP 200.

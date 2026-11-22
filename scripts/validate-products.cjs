@@ -14,7 +14,7 @@ const sandbox = {
 vm.runInNewContext(`${productScript}\nglobalThis.__ProductData = ProductData;`, sandbox);
 const parser = sandbox.__ProductData;
 const catalog = JSON.parse(fs.readFileSync(path.join(root, 'products/catalog.json'), 'utf8'));
-const requiredFields = ['title', 'slug', 'category', 'status', 'tagline', 'summary', 'card_image', 'hero_image', 'image_alt'];
+const requiredFields = ['title', 'slug', 'category', 'status', 'tagline', 'summary', 'card_image', 'card_image_alt', 'hero_image', 'hero_image_alt'];
 const seen = new Set();
 
 for (const entry of catalog.products) {
@@ -62,14 +62,31 @@ for (const entry of catalog.products) {
   if (metadata.slug !== entry.slug) throw new Error(`Slug mismatch in ${entry.source}`);
   if (!body.startsWith('## ')) throw new Error(`${entry.source} needs a level-two opening heading`);
 
-  const images = [metadata.card_image, metadata.hero_image, ...metadata.gallery];
+  if (metadata.gallery.length !== metadata.gallery_alts.length) {
+    throw new Error(`${entry.source} must provide one gallery_alts description for every gallery image`);
+  }
+
+  const images = [metadata.card_image, metadata.hero_image];
   for (const image of images) {
     if (!image.startsWith(`${productFolder}/images/`)) throw new Error(`Product image must be inside ${productFolder}/images: ${image}`);
     if (!fs.existsSync(path.join(root, image))) throw new Error(`Missing image: ${image}`);
   }
+  for (const image of metadata.gallery) {
+    if (!image.startsWith(`${productFolder}/images/gallery/`)) throw new Error(`Gallery image must be inside ${productFolder}/images/gallery: ${image}`);
+    if (!fs.existsSync(path.join(root, image))) throw new Error(`Missing gallery image: ${image}`);
+  }
+
+  const inlineImages = [...body.matchAll(/^!\[([^\]]+)]\((\S+?)(?:\s+["']([^"']+)["'])?\)$/gm)];
+  for (const imageMatch of inlineImages) {
+    const [, altText, image] = imageMatch;
+    if (!altText.trim()) throw new Error(`Inline image needs alt text in ${entry.source}`);
+    if (!image.startsWith(`${productFolder}/images/`)) throw new Error(`Inline image must be inside ${productFolder}/images: ${image}`);
+    if (!fs.existsSync(path.join(root, image))) throw new Error(`Missing inline image: ${image}`);
+  }
 
   const html = parser.markdownToHtml(body);
   if (!html.includes('<h2>') || !html.includes('<p>')) throw new Error(`Markdown render failed: ${entry.source}`);
+  if (inlineImages.length && !html.includes('<figure class="markdown-image">')) throw new Error(`Inline image render failed: ${entry.source}`);
   console.log(`OK ${key}`);
 }
 

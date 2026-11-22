@@ -7,8 +7,10 @@ tagline: Reliable environmental sensing for remote spaces and distributed operat
 summary: A low-power wireless sensor platform for collecting environmental data across buildings, farms and industrial sites.
 card_image: products/hardware_products/sensenode_environment_monitor/images/sensenode-monitor.svg
 hero_image: products/hardware_products/sensenode_environment_monitor/images/sensenode-monitor.svg
-image_alt: Illustration of the SenseNode wireless environmental monitor
-gallery: products/hardware_products/sensenode_environment_monitor/images/sensenode-network.svg
+card_image_alt: SenseNode wireless environment monitor product thumbnail
+hero_image_alt: SenseNode environment monitor displaying temperature and humidity readings
+gallery: products/hardware_products/sensenode_environment_monitor/images/gallery/sensenode-network.svg
+gallery_alts: Diagram showing multiple SenseNode monitors connected across distributed locations
 order: 2
 ---
 ## Product overview

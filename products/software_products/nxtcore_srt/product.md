@@ -7,8 +7,10 @@ tagline: A lightweight, modular and security-aware real-time operating system fo
 summary: An open-source embedded RTOS focused on deterministic scheduling, configurable kernel services, portability, observability and maintainable C code.
 card_image: products/software_products/nxtcore_srt/images/nxtcore-srt.svg
 hero_image: products/software_products/nxtcore_srt/images/nxtcore-srt.svg
-image_alt: NxtCore-SRT real-time operating system architecture illustration
-gallery: products/software_products/nxtcore_srt/images/nxtcore-architecture.svg
+card_image_alt: NxtCore-SRT open-source real-time operating system thumbnail
+hero_image_alt: NxtCore-SRT embedded operating system shown as layered software components
+gallery: products/software_products/nxtcore_srt/images/gallery/nxtcore-architecture.svg|products/software_products/nxtcore_srt/images/gallery/nxtcore-kernel-services.svg
+gallery_alts: NxtCore-SRT architecture from application API to hardware|NxtCore-SRT kernel services including scheduling synchronization IPC timers and tracing
 order: 3
 ---
 ## Product overview
@@ -16,6 +18,12 @@ order: 3
 NxtCore-SRT is a lightweight, modular real-time operating system designed for embedded systems. The project focuses on deterministic scheduling, kernel isolation, configurable services, hardware portability, system-call interfaces, synchronization, inter-task communication, tracing and embedded-system security.
 
 > Version 0.1.0 is under active development. APIs, configuration options, internal interfaces and kernel behavior may change between releases.
+
+## Architecture at a glance
+
+The portable kernel is separated from public application interfaces and architecture-specific hardware support.
+
+![NxtCore-SRT layered architecture showing the application API kernel port layer and target hardware](products/software_products/nxtcore_srt/images/content/nxtcore-layer-model.svg "NxtCore-SRT layered architecture")
 
 ## Core capabilities
 
