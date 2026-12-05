@@ -102,7 +102,7 @@ The development activities covered:
 
 The prototype testing process involved hardware observations, firmware execution logs and functional validation.
 
-![Actual assembled PCB prototype](products/hardware_products/e-scooter-iot-control-unit-poc/Images/content/assmbled_p.PNG "Prototype hardware")
+![Actual assembled PCB prototype](products/hardware_products/e-scooter-iot-control-unit-poc/Images/content/assmbled_p.png "Prototype hardware")
 
 ## Typical applications
 
