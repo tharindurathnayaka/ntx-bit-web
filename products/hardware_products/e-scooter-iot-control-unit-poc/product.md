@@ -5,11 +5,11 @@ category: IoT Hardware
 status: Prototype
 tagline: A custom STM32-based IoT control unit bringing GPS positioning, cellular connectivity and remote control capabilities to electric scooters.
 summary: An embedded hardware and firmware proof of concept integrating STM32, GPS, A7670 cellular connectivity, battery monitoring and remote command handling for connected e-scooters.
-card_image: products/hardware_products/e-scooter-iot-control-unit-poc/images/card_image.png
+card_image: products/hardware_products/e-scooter-iot-control-unit-poc/Images/card_image.png
 card_image_alt: Assembled STM32-based e-scooter IoT controller PCB
-hero_image: products/hardware_products/e-scooter-iot-control-unit-poc/images/card_image.png
+hero_image: products/hardware_products/e-scooter-iot-control-unit-poc/Images/card_image.png
 hero_image_alt: Custom-designed IoT controller PCB developed for electric scooter integration
-gallery: products/hardware_products/e-scooter-iot-control-unit-poc/images/gallery/g_image1.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/images/gallery/g_image2.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/images/gallery/g_image3.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/images/gallery/g_image4.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/images/gallery/g_image5.jpeg
+gallery: products/hardware_products/e-scooter-iot-control-unit-poc/Images/gallery/g_image1.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/Images/gallery/g_image2.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/Images/gallery/g_image3.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/Images/gallery/g_image4.jpeg|products/hardware_products/e-scooter-iot-control-unit-poc/Images/gallery/g_image5.jpeg
 gallery_alts: Top view of the assembled IoT controller PCB|Close-up of the STM32 controller and electronic components|IoT controller prototype during hardware and firmware testing
 order: 10
 ---
@@ -38,7 +38,7 @@ The major functional blocks include:
 - **Status Indicators:** LED-based system status indication.
 - **Flash Storage:** Local data buffering to support offline resilience.
 
-![High-level architecture of the e-scooter IoT control unit](products/hardware_products/e-scooter-iot-control-unit-poc/images/content/arch.jpeg "System architecture")
+![High-level architecture of the e-scooter IoT control unit](products/hardware_products/e-scooter-iot-control-unit-poc/Images/content/arch.jpeg "System architecture")
 
 The custom PCB integrates the required electronic components and communication interfaces into a dedicated embedded hardware platform.
 
@@ -102,7 +102,7 @@ The development activities covered:
 
 The prototype testing process involved hardware observations, firmware execution logs and functional validation.
 
-![Actual assembled PCB prototype](products/hardware_products/e-scooter-iot-control-unit-poc/images/content/assmbled_p.PNG "Prototype hardware")
+![Actual assembled PCB prototype](products/hardware_products/e-scooter-iot-control-unit-poc/Images/content/assmbled_p.PNG "Prototype hardware")
 
 ## Typical applications
 
